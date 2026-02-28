@@ -1,5 +1,4 @@
-👨🏻‍💻 Customer Behavior Data Analyst Portfolio Project
-📊 End-to-End Data Analytics Workflow | Python • SQL • Power BI
+Customer Behavior Data Analyst Portfolio Project End-to-End Data Analytics Workflow | Python • SQL • Power BI
 
 This project showcases a complete, industry-standard data analytics workflow designed to simulate real-world responsibilities of a Data Analyst. The objective is to transform raw customer transaction data into meaningful business insights that support data-driven decision-making.
 
